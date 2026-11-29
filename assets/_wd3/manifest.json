@@ -1,0 +1,1428 @@
+{
+ "entryUrl": "https://jrlautomotiva.com.br/",
+ "capturedAt": "2026-11-29T01:29:16+00:00",
+ "indexHtml": {
+  "kind": "arquivo",
+  "description": "site vivo aberto com duplo clique (file://): um runtime faz o papel do Service Worker; imagens e vídeos que a página só exibe são lidos de assets/, o resto (CSS, JS, fontes, dados, imagens de WebGL) vai embutido no index.html"
+ },
+ "files": [
+  {
+   "url": "https://jrlautomotiva.com.br/favicon.ico",
+   "file": "assets/jrlautomotiva.com.br/favicon.ico",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 1104,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/",
+   "file": "assets/jrlautomotiva.com.br/index.html",
+   "type": "text/html",
+   "resourceType": "document",
+   "size": 342702,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-admin/admin-ajax.php?action=pys_get_pbid",
+   "file": "assets/jrlautomotiva.com.br/wp-admin/admin-ajax.php__qda2b3125.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 99,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 16223,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/pixelyoursite/dist/scripts/public.js?ver=1777009944",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/pixelyoursite/dist/scripts/public__q5b961955.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 83978,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/pixelyoursite/dist/scripts/sha256.js?ver=1788333710",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/plugins/pixelyoursite/dist/scripts/sha256__qb5def66b.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 13204,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/header-footer__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 7533,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/reset.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/reset__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 5874,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/theme.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/css/theme__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 5814,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=1777009944",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/themes/hello-elementor/assets/js/hello-frontend__q5b961955.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 1829,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/roboto__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 95724,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/robotoslab__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 21933,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/sora.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/cache/min/1/wp-content/uploads/elementor/google-fonts/css/sora__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 6320,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/burst-statistics/endpoint.php",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/burst-statistics/endpoint.php__post9b9677b0.html",
+   "type": "text/html",
+   "resourceType": "ping",
+   "size": 0,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min.css?ver=1791885378",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.min__q35af289f.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 2782,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min__qfe82679c.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 162,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min__qfe82679c.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 26891,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/widget-nested-carousel.min.css?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/css/widget-nested-carousel.min__qfe82679c.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 9723,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min__qfe82679c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 44708,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/frontend.min__qfe82679c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 24210,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/nav-menu.a23fbd67486c5bedf26c.bundle.min.js",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/nav-menu.a23fbd67486c5bedf26c.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5282,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/nested-carousel.d08a5094d95215833b5c.bundle.min.js",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/nested-carousel.d08a5094d95215833b5c.bundle.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 3837,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min__qfe82679c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 6263,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min__qf5aa9050.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 24109,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=3.27.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min__qfe82679c.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 3721,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 6713,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 5486,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/frontend.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 54666,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-divider.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 4258,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-google_maps.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 261,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-heading.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 560,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-icon-box.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-icon-box.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 4726,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-icon-list.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 10255,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-image.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 214,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/css/widget-social-icons.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 5110,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/background-slideshow.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 23186,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/background-video.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/background-video.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 24570,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/text-editor.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/chunks/text-editor.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 20662,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/frontend-modules.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 60057,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/frontend.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 61180,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/js/webpack.runtime.min__qe1e6cbaa.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 103,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-bob.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-bob.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 567,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-float.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-float.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 244,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-sink.min.css?ver=4.4.2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-sink.min__qe1e6cbaa.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 239,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min__qfd55fa22.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 143663,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js?ver=0.2.3",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min__q32cf08b9.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 1317,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js?ver=2.1.3",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min__q5b010f14.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 1709,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/plugins/wp-rocket/assets/js/lazyload/17.5/lazyload.min.js",
+   "file": "assets/jrlautomotiva.com.br/wp-content/plugins/wp-rocket/assets/js/lazyload/17.5/lazyload.min.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 8291,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-180x180.png",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-180x180.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 10409,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-192x192.png",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-192x192.png",
+   "type": "image/png",
+   "resourceType": "other",
+   "size": 11501,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-32x32.png",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/10/cropped-Design-sem-nome-1-32x32.png",
+   "type": "image/webp",
+   "resourceType": "other",
+   "size": 408,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/12/92043852905-e1717547436858-1024x82-1.webp",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/12/92043852905-e1717547436858-1024x82-1.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 10526,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/12/bg-desktop-op2.png",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/12/bg-desktop-op2.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 49564,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/12/bg-pecas-desktop.png",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/12/bg-pecas-desktop.png",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 45984,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/2024/12/fgqedqef-300x300-1.webp",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/2024/12/fgqedqef-300x300-1.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 7310,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/burst/js/burst.min.js?ver=1795888251",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/burst/js/burst.min__q28102c9f.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 17738,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/elementor/css/post-13.css?ver=1795843424",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/elementor/css/post-13__qfd4fa31f.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 1468,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/elementor/css/post-228.css?ver=1795843425",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/elementor/css/post-228__q3690d7d7.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 80753,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 40128,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/elementor/google-fonts/fonts/sora-xmqbuffyt72xzqupdg.woff2",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/elementor/google-fonts/fonts/sora-xmqbuffyt72xzqupdg.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 33616,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/uploads/trustindex-google-widget.css?1794546838",
+   "file": "assets/jrlautomotiva.com.br/wp-content/uploads/trustindex-google-widget__qb97b708a.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 96838,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2024/12/Copia-de-Design-sem-nome-e1733925236409.png.webp",
+   "file": "assets/jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2024/12/Copia-de-Design-sem-nome-e1733925236409.png.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 33836,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2024/12/WhatsApp-Image-2024-12-23-at-17.40.49-3.jpeg.webp",
+   "file": "assets/jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2024/12/WhatsApp-Image-2024-12-23-at-17.40.49-3.jpeg.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 44524,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2025/01/gla-2.png.webp",
+   "file": "assets/jrlautomotiva.com.br/wp-content/webp-express/webp-images/uploads/2025/01/gla-2.png.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 66254,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "file": "assets/jrlautomotiva.com.br/wp-includes/js/dist/hooks.min__q158a3452.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5107,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "file": "assets/jrlautomotiva.com.br/wp-includes/js/dist/i18n.min__q60189b8e.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 5791,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "file": "assets/jrlautomotiva.com.br/wp-includes/js/jquery/jquery-migrate.min__qed1ec5e4.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 13577,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "file": "assets/jrlautomotiva.com.br/wp-includes/js/jquery/jquery.min__qc8a53ae4.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 87553,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "library": {
+    "name": "jquery",
+    "version": "3.7.1"
+   },
+   "role": "library"
+  },
+  {
+   "url": "https://jrlautomotiva.com.br/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+   "file": "assets/jrlautomotiva.com.br/wp-includes/js/jquery/ui/core.min__qf16cc6b0.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 18674,
+   "status": 200,
+   "party": "first",
+   "passes": [
+    "desktop"
+   ],
+   "role": "site"
+  },
+  {
+   "url": "https://cdn.trustindex.io/assets/fonts/poppins/latin-600.woff2",
+   "file": "assets/cdn.trustindex.io/assets/fonts/poppins/latin-600.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 8000,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.trustindex.io/assets/fonts/poppins/latin.woff2",
+   "file": "assets/cdn.trustindex.io/assets/fonts/poppins/latin.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 7884,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.trustindex.io/assets/platform/Google/icon.svg",
+   "file": "assets/cdn.trustindex.io/assets/platform/Google/icon.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 51351,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.trustindex.io/assets/platform/Google/star/f.svg",
+   "file": "assets/cdn.trustindex.io/assets/platform/Google/star/f.svg",
+   "type": "image/svg+xml",
+   "resourceType": "image",
+   "size": 1726,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://cdn.trustindex.io/loader.js",
+   "file": "assets/cdn.trustindex.io/loader.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 104329,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Google+Sans:400,500,700|Google+Sans+Text:400,500,700&lang=pt",
+   "file": "assets/fonts.googleapis.com/css__q3c3d94de.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 87985,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.googleapis.com/css?family=Google+Sans+Text:400&text=%E2%86%90%E2%86%92%E2%86%91%E2%86%93&lang=pt",
+   "file": "assets/fonts.googleapis.com/css__qae0ab1ea.css",
+   "type": "text/css",
+   "resourceType": "stylesheet",
+   "size": 272,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "file": "assets/fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "type": "font/woff2",
+   "resourceType": "font",
+   "size": 37520,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a-/ALV-UjWqwXt4kmExrR6iPHwGSOzVvMY14crB9yqPKMnlm_Hhq9oV4DUy=w128-h128-c-rp-mo-ba2-br100",
+   "file": "assets/lh3.googleusercontent.com/a-/ALV-UjWqwXt4kmExrR6iPHwGSOzVvMY14crB9yqPKMnlm_Hhq9oV4DUy=w128-h128-c-rp-mo-ba2-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 25221,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocIi1S0e5aJg_aZLukNndByE3pi3Pa5XcYrmVuckto8x4DW2kk0=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocIi1S0e5aJg_aZLukNndByE3pi3Pa5XcYrmVuckto8x4DW2kk0=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 3708,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocJ66somHINnVx1R1slJTOskZ_eNBErdiXIwy6UszWBqsoGvew=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocJ66somHINnVx1R1slJTOskZ_eNBErdiXIwy6UszWBqsoGvew=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 3602,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocJW5nEl7vAoWTqKT1fU52Cfp59gwAOD4CqTUNQk-EyxGeQ8JQ=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocJW5nEl7vAoWTqKT1fU52Cfp59gwAOD4CqTUNQk-EyxGeQ8JQ=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 4724,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocKNm-xNKo-xc7NEdDKpToAlaBD1XXE5U4z5pRk_bc7B3BPbWw=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocKNm-xNKo-xc7NEdDKpToAlaBD1XXE5U4z5pRk_bc7B3BPbWw=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 4797,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocKwOYIhlMXOBbFIy9o8kujOwEfkD0uEON42kXw3VStyhyjprA=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocKwOYIhlMXOBbFIy9o8kujOwEfkD0uEON42kXw3VStyhyjprA=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 4512,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://lh3.googleusercontent.com/a/ACg8ocLly0Uoslvv33y23B_HS8Zk46xLT6_oZft-7l57VyGz1zueSg=w128-h128-c-rp-mo-br100",
+   "file": "assets/lh3.googleusercontent.com/a/ACg8ocLly0Uoslvv33y23B_HS8Zk46xLT6_oZft-7l57VyGz1zueSg=w128-h128-c-rp-mo-br100.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 32025,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+   "file": "assets/maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo__postb7ea034b.bin",
+   "type": "application/json+protobuf",
+   "resourceType": "xhr",
+   "size": 27377,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+   "file": "assets/maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo__postdce3c04d.bin",
+   "type": "application/json+protobuf",
+   "resourceType": "xhr",
+   "size": 9886,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/common.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/common.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 131417,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/controls.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/controls.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 104545,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/geometry.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/geometry.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 7530,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/log.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/log.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 30810,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/main.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/main.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 309987,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/map.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/map.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 81524,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/onion.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/onion.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 28666,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/places.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/places.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 538648,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/places_impl.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/places_impl.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 13532,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/search.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/search.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 2642,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/search_impl.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/search_impl.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 3564,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/util.js",
+   "file": "assets/maps.googleapis.com/maps-api-v3/api/js/67/1d/intl/pt_br/util.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 319129,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i6199773&2i9522524&2e1&3u16&4m2&1u513&2u300&5m6&1e0&5spt-BR&6sus&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=92871",
+   "file": "assets/maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage__q6771b16f.png",
+   "type": "image/png",
+   "resourceType": "image",
+   "size": 10107,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=pt_BR&experimentation=allowed&callback=onApiLoad",
+   "file": "assets/maps.googleapis.com/maps/api/js__qd5dfb1d1.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 15917,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+   "file": "assets/maps.googleapis.com/maps/api/mapsjs/gen_204__qe86b9bbe.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 3,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.gstatic.com/mapfiles/openhand_8_8.cur",
+   "file": "assets/maps.gstatic.com/mapfiles/openhand_8_8.cur.bmp",
+   "type": "image/bmp",
+   "resourceType": "image",
+   "size": 326,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://maps.gstatic.com/maps-api-v3/embed/js/67/1d/intl/pt_br/init_embed.js",
+   "file": "assets/maps.gstatic.com/maps-api-v3/embed/js/67/1d/intl/pt_br/init_embed.js",
+   "type": "text/javascript",
+   "resourceType": "script",
+   "size": 251485,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ],
+   "role": "third-party"
+  },
+  {
+   "url": "https://www.google.com/maps/embed?origin=mfe&pb=!1m4!2m1!1sJRL+Solu%C3%A7%C3%B5es+Automotivas!5e0!6i16",
+   "file": "assets/www.google.com/maps/embed__q1da3187b.html",
+   "type": "text/html",
+   "resourceType": "document",
+   "size": 2230,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24219!3i37198!4i256!2m3!1e0!2sm!3i805571472!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=29551",
+   "file": "assets/www.google.com/maps/vt__q23b57f75.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 4138,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m4!1m3!1i16!2i24217!3i37197!1m4!1m3!1i16!2i24217!3i37198!1m4!1m3!1i16!2i24218!3i37197!1m4!1m3!1i16!2i24219!3i37197!1m4!1m3!1i16!2i24218!3i37198!1m4!1m3!1i16!2i24219!3i37198!2m3!1e0!2sm!3i805571814!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e3!12m2!5b1!6b1!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=40432",
+   "file": "assets/www.google.com/maps/vt__q2eb6b69f.json",
+   "type": "application/json",
+   "resourceType": "xhr",
+   "size": 5644,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24217!3i37197!4i256!2m3!1e0!2sm!3i805571329!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=92225",
+   "file": "assets/www.google.com/maps/vt__q658f2b84.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 2360,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24219!3i37197!4i256!2m3!1e0!2sm!3i805571329!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=120549",
+   "file": "assets/www.google.com/maps/vt__q75670e73.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 8178,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i13!2i3027!3i4649!4i256!2m1!1e1!3m12!2spt-BR!3sUS!5e289!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcy5lOmx8cC52Om9mZg!4e0!5m1!1e3!23i47083502&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=30739",
+   "file": "assets/www.google.com/maps/vt__q75dd8d7e.jpg",
+   "type": "image/jpeg",
+   "resourceType": "image",
+   "size": 22011,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24218!3i37197!4i256!2m3!1e0!2sm!3i805571329!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=106387",
+   "file": "assets/www.google.com/maps/vt__q900ccc76.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 2304,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24218!3i37198!4i256!2m3!1e0!2sm!3i805571472!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=15389",
+   "file": "assets/www.google.com/maps/vt__qa8367446.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 4734,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  },
+  {
+   "url": "https://www.google.com/maps/vt?pb=!1m5!1m4!1i16!2i24217!3i37198!4i256!2m3!1e0!2sm!3i805571329!2m3!1e2!2scategorical-search-results-injection!5i1!3m13!2spt-BR!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m1!1e3!23i47083502!27m32!299174093m31!2sJRL+Solu%C3%A7%C3%B5es+Automotivas!5m8!1m2!1y10722972856556599359!2y2715669153269299441!2s%2Fg%2F11vrf_1d4q!4m2!1x4058337199!2x3824891323!15sgcid%3Aauto_repair_shop!5m8!1m2!1y10722797316240199677!2y2919482203654223074!2s%2Fg%2F11_0g5grsp!4m2!1x4058913539!2x3825807282!15sgcid%3Aauto_repair_shop!6e0!8e1!13m8!1m6!1m2!1sauto_repair_shop!3f0.2870161533355713!1m2!1scar_repair!3f0.2758204638957977!2f0.2870161533355713!17b1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=30212",
+   "file": "assets/www.google.com/maps/vt__qcd0f230c.webp",
+   "type": "image/webp",
+   "resourceType": "image",
+   "size": 6960,
+   "status": 200,
+   "party": "third",
+   "passes": [
+    "desktop"
+   ]
+  }
+ ]
+}
